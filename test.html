@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coockie clicker 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <p id="output"></p>
+    <button id="knapp"><img src="kaka.png"></button>
+    <button id="mouse">Mouse</button>
+    <h1 id="musräknare"></h1>
+</div>
+    <script>
+        let auto1 = 1;
+        let utText = 0;
+        let räknare = 0;
+    
+        const text = document.getElementById('output');
+        const knapp = document.getElementById('knapp');
+
+        knapp.addEventListener('click', function (event){
+            utText += 1;
+            auto1 =1;
+            text.textContent = utText;
+        });
+
+        const auto1btn = document.getElementById('mouse')
+auto1btn.addEventListener('click', function (event){
+    setInterval(() => {
+        utText+= auto1;
+        text.textContent = utText;
+    }, 1000)
+})
+
+  const mus = document.getElementById('musräknare');
+        const autoI = document.getElementById('mouse');
+
+        mouse.addEventListener('click', function (event){
+            räknare += 1;
+            mus.textContent = räknare;
+        });
+    </script>
+</body>
+</html>

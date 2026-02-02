@@ -1,0 +1,45 @@
+body{
+    background-image: url("https://wallpaperaccess.com/full/4737828.jpg") ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.container{
+    position: relative;
+}
+
+#output {
+   position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  font-weight: bold;
+  pointer-events: none; 
+}
+
+#knapp{
+        display: flex;
+    justify-content: center;
+    border: none;
+    width: 400px;
+    height: 400px;
+    background: none;
+    transition: transform 0.15s ease;
+}
+
+button:hover{
+   transform: scale(1.1) ;
+}
+
+button:active{
+    transform: scale(0.92);
+}
+#mouse{
+    width: 20vh;
+    height: 50px;
+    right: 20vh;
+}
